@@ -1,0 +1,327 @@
+{
+  "title": "Monitoraggio scadenze dei contratti pubblici",
+  "description": "Controllo delle scadenze contrattuali e delle relative procedure di gara, con avvisi e avanzamento delle verifiche.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "scadenze-contratti",
+      "title": "Scadenze contratti",
+      "description": "Panoramica dei contratti in scadenza e delle procedure di gara associate.",
+      "metrics": [
+        {
+          "label": "Contratti monitorati",
+          "value": "8"
+        },
+        {
+          "label": "In scadenza entro 30 giorni",
+          "value": "3"
+        },
+        {
+          "label": "Gare da avviare",
+          "value": "2"
+        },
+        {
+          "label": "Verifiche completate",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Codice contratto",
+        "Oggetto",
+        "Organizzazione",
+        "Scadenza",
+        "Procedura di gara",
+        "Stato verifica"
+      ],
+      "rows": [
+        [
+          "CT-2026-014",
+          "Manutenzione impianti termici",
+          "Consorzio Lumo",
+          "18/04/2026",
+          "Procedura aperta",
+          "Da verificare"
+        ],
+        [
+          "CT-2026-021",
+          "Servizi di pulizia sedi",
+          "Unione Vela",
+          "24/04/2026",
+          "Accordo quadro",
+          "In corso"
+        ],
+        [
+          "CT-2025-033",
+          "Fornitura materiali d'ufficio",
+          "Ente Nubi",
+          "02/05/2026",
+          "Procedura negoziata",
+          "Da avviare"
+        ],
+        [
+          "CT-2026-008",
+          "Manutenzione aree verdi",
+          "Comune immaginario di Riva Lume",
+          "16/05/2026",
+          "Procedura aperta",
+          "Completata"
+        ],
+        [
+          "CT-2025-027",
+          "Servizio di trasporto locale",
+          "Consorzio Lumo",
+          "28/05/2026",
+          "Procedura ristretta",
+          "In corso"
+        ],
+        [
+          "CT-2026-019",
+          "Gestione archivi",
+          "Unione Vela",
+          "11/06/2026",
+          "Affidamento diretto",
+          "Completata"
+        ],
+        [
+          "CT-2025-041",
+          "Presidio e vigilanza",
+          "Ente Nubi",
+          "19/06/2026",
+          "Procedura aperta",
+          "Da avviare"
+        ],
+        [
+          "CT-2026-025",
+          "Manutenzione segnaletica",
+          "Comune immaginario di Riva Lume",
+          "30/06/2026",
+          "Procedura negoziata",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice contratto",
+        "Oggetto",
+        "Organizzazione",
+        "Scadenza",
+        "Procedura di gara",
+        "Stato verifica"
+      ]
+    },
+    {
+      "id": "procedure-gara",
+      "title": "Procedure di gara",
+      "description": "Elenco delle procedure associate ai contratti, con fase corrente e prossima attività.",
+      "metrics": [
+        {
+          "label": "Procedure aperte",
+          "value": "3"
+        },
+        {
+          "label": "In programmazione",
+          "value": "2"
+        },
+        {
+          "label": "In valutazione",
+          "value": "2"
+        },
+        {
+          "label": "Aggiudicazioni concluse",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Codice procedura",
+        "Oggetto",
+        "Organizzazione",
+        "Tipologia",
+        "Fase",
+        "Prossima attività"
+      ],
+      "rows": [
+        [
+          "PG-2026-006",
+          "Manutenzione impianti termici",
+          "Consorzio Lumo",
+          "Procedura aperta",
+          "Documentazione",
+          "Verifica requisiti"
+        ],
+        [
+          "PG-2026-009",
+          "Servizi di pulizia sedi",
+          "Unione Vela",
+          "Accordo quadro",
+          "Pubblicazione",
+          "Raccolta offerte"
+        ],
+        [
+          "PG-2026-011",
+          "Fornitura materiali d'ufficio",
+          "Ente Nubi",
+          "Procedura negoziata",
+          "Programmazione",
+          "Definizione criteri"
+        ],
+        [
+          "PG-2026-013",
+          "Manutenzione aree verdi",
+          "Comune immaginario di Riva Lume",
+          "Procedura aperta",
+          "Aggiudicata",
+          "Stipula contratto"
+        ],
+        [
+          "PG-2026-015",
+          "Servizio di trasporto locale",
+          "Consorzio Lumo",
+          "Procedura ristretta",
+          "Valutazione",
+          "Conclusione commissione"
+        ],
+        [
+          "PG-2026-017",
+          "Gestione archivi",
+          "Unione Vela",
+          "Affidamento diretto",
+          "Aggiudicata",
+          "Formalizzazione"
+        ],
+        [
+          "PG-2026-019",
+          "Presidio e vigilanza",
+          "Ente Nubi",
+          "Procedura aperta",
+          "Programmazione",
+          "Approvazione avviso"
+        ],
+        [
+          "PG-2026-022",
+          "Manutenzione segnaletica",
+          "Comune immaginario di Riva Lume",
+          "Procedura negoziata",
+          "Valutazione",
+          "Verifica offerte"
+        ]
+      ],
+      "form": [
+        "Codice procedura",
+        "Oggetto",
+        "Organizzazione",
+        "Tipologia",
+        "Fase",
+        "Prossima attività"
+      ]
+    },
+    {
+      "id": "verifiche-scadenze",
+      "title": "Verifiche e avvisi",
+      "description": "Registro delle verifiche svolte sulle scadenze, con azioni conseguenti e responsabile organizzativo.",
+      "metrics": [
+        {
+          "label": "Verifiche da completare",
+          "value": "3"
+        },
+        {
+          "label": "Avvisi programmati",
+          "value": "4"
+        },
+        {
+          "label": "Rinnovi in valutazione",
+          "value": "2"
+        },
+        {
+          "label": "Proroghe registrate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Codice contratto",
+        "Data verifica",
+        "Esito controllo",
+        "Azione prevista",
+        "Organizzazione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "CT-2026-014",
+          "19/03/2026",
+          "Scadenza ravvicinata",
+          "Avvio nuova procedura",
+          "Consorzio Lumo",
+          "Da completare"
+        ],
+        [
+          "CT-2026-021",
+          "19/03/2026",
+          "Documenti da aggiornare",
+          "Richiesta integrazione",
+          "Unione Vela",
+          "In corso"
+        ],
+        [
+          "CT-2025-033",
+          "20/03/2026",
+          "Gara non avviata",
+          "Pianificazione procedura",
+          "Ente Nubi",
+          "Da completare"
+        ],
+        [
+          "CT-2026-008",
+          "20/03/2026",
+          "Verifica conforme",
+          "Monitoraggio ordinario",
+          "Comune immaginario di Riva Lume",
+          "Completata"
+        ],
+        [
+          "CT-2025-027",
+          "21/03/2026",
+          "Rinnovo da valutare",
+          "Analisi fabbisogno",
+          "Consorzio Lumo",
+          "In corso"
+        ],
+        [
+          "CT-2026-019",
+          "21/03/2026",
+          "Verifica conforme",
+          "Archiviazione controllo",
+          "Unione Vela",
+          "Completata"
+        ],
+        [
+          "CT-2025-041",
+          "22/03/2026",
+          "Scadenza da pianificare",
+          "Avviso al servizio competente",
+          "Ente Nubi",
+          "Da completare"
+        ],
+        [
+          "CT-2026-025",
+          "22/03/2026",
+          "Proroga registrata",
+          "Aggiornamento calendario",
+          "Comune immaginario di Riva Lume",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice contratto",
+        "Data verifica",
+        "Esito controllo",
+        "Azione prevista",
+        "Organizzazione",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "blu-istituzionale",
+    "fonts": "istituzionale"
+  }
+}
